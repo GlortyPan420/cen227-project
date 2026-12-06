@@ -1,0 +1,87 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Luna Beauty Studio | Randevu</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header class="site-header">
+    <a class="logo" href="index.html">Luna <span>Beauty Studio</span></a>
+    <nav>
+      <a href="index.html">Hizmetler</a>
+      <a href="uzman.html">Uzmanlarımız</a>
+      <a class="active" href="randevu.html">Randevu</a>
+      <a href="fiyatlar.html">Fiyat Listesi</a>
+    </nav>
+  </header>
+
+  <main class="container page narrow">
+    <div class="section-heading">
+      <p class="eyebrow">SİZE UYGUN ZAMANI SEÇİN</p>
+      <h1>Randevu Formu</h1>
+      <p>Formu doldurun. Talebinizin ardından salonumuz sizinle iletişime geçecektir.</p>
+    </div>
+
+    <form id="randevuForm" class="form-card" novalidate>
+      <div class="form-row">
+        <label for="adSoyad">Ad Soyad *</label>
+        <input type="text" id="adSoyad" placeholder="Adınız ve soyadınız">
+        <small class="error" id="adSoyadError"></small>
+      </div>
+      <div class="form-row">
+        <label for="telefon">Telefon *</label>
+        <input type="tel" id="telefon" placeholder="05XX XXX XX XX">
+        <small class="error" id="telefonError"></small>
+      </div>
+      <div class="form-row">
+        <label for="hizmet">Almak istediğiniz hizmet *</label>
+        <select id="hizmet">
+          <option value="">Hizmet seçiniz</option>
+        </select>
+        <small class="error" id="hizmetError"></small>
+      </div>
+      <div class="form-row">
+        <label for="uzman">Uzman tercihi</label>
+        <select id="uzman">
+          <option value="">Fark etmez</option>
+          <option>Elif Yılmaz</option>
+          <option> Zeynep Demir</option>
+          <option> Merve Kaya</option>
+          <option> Derya Aydın</option>
+        </select>
+      </div>
+      <div class="form-row">
+        <label for="tarih">Randevu tarihi *</label>
+        <input type="date" id="tarih">
+        <small class="error" id="tarihError"></small>
+      </div>
+      <div class="form-row">
+        <label for="saat">Randevu saati *</label>
+        <select id="saat">
+          <option value="">Saat seçiniz</option>
+          <option>09:00</option><option>10:00</option><option>11:00</option>
+          <option>12:00</option><option>13:00</option><option>14:00</option>
+          <option>15:00</option><option>16:00</option><option>17:00</option>
+        </select>
+        <small class="error" id="saatError"></small>
+      </div>
+      <div class="form-row">
+        <label for="not">Eklemek istediğiniz not</label>
+        <textarea id="not" rows="4" placeholder="Varsa belirtmek istedikleriniz..."></textarea>
+      </div>
+      <label class="check-row">
+        <input type="checkbox" id="onay">
+        <span>Randevu talebimin değerlendirilmesi için verdiğim bilgilerin kullanılmasını kabul ediyorum. *</span>
+      </label>
+      <small class="error" id="onayError"></small>
+      <button class="button full" type="submit">Randevu Talebi Gönder</button>
+      <p id="formSonuc" class="form-result" aria-live="polite"></p>
+    </form>
+  </main>
+
+  <footer><p>© 2026 Luna Beauty Studio</p></footer>
+  <script src="script.js"></script>
+</body>
+</html>
